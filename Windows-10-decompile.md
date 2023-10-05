@@ -1,93 +1,4 @@
-Welcome to the GetVirtualDesktopAPI_DIA wiki!
-True
-Traceback (most recent call last):
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 101, in <module>
-    twinuipcshell.loadPDB()
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 85, in loadPDB
-    self.downloadPDB()
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 77, in downloadPDB
-    r.raise_for_status()
-  File "C:\Users\temp\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\models.py", line 1021, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/CC9152DFF977614600000000000000071/twinui.pcshell.pdb
-PS C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master> python DiaGetVDInfo.py
-C:\Windows\System32\twinui.pcshell.dll
-True
-Traceback (most recent call last):
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 101, in <module>
-    twinuipcshell.loadPDB()
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 85, in loadPDB
-    self.downloadPDB()
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 77, in downloadPDB
-    r.raise_for_status()
-  File "C:\Users\temp\AppData\Local\Programs\Python\Python312\Lib\site-packages\requests\models.py", line 1021, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 404 Client Error: Not Found for url: https://msdl.microsoft.com/download/symbols/twinui.pcshell.pdb/CC9152DFF977614600000000000000071/twinui.pcshell.pdb
-PS C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master> python DiaGetVDInfo.py
-C:\Windows\System32\twinui.pcshell.dll
-True
-Traceback (most recent call last):
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 101, in <module>
-    twinuipcshell.loadPDB()
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 85, in loadPDB
-    self.downloadPDB()
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 69, in downloadPDB
-    pdbUrl, pdbFileName = getPDBURL(self)
-                          ^^^^^^^^^^^^^^^
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 61, in getPDBURL
-    guid += f'{int.from_bytes(debug_entry.Signature_Data4, byteorder="big"):016x}'
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: cannot convert 'int' object to bytes
-PS C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master> python -m pip uninstall pefile
-Found existing installation: pefile 2023.2.7
-Uninstalling pefile-2023.2.7:
-  Would remove:
-    c:\users\temp\appdata\local\programs\python\python312\lib\site-packages\ordlookup\*
-    c:\users\temp\appdata\local\programs\python\python312\lib\site-packages\pefile-2023.2.7.dist-info\*
-    c:\users\temp\appdata\local\programs\python\python312\lib\site-packages\pefile.py
-    c:\users\temp\appdata\local\programs\python\python312\lib\site-packages\peutils.py
-Proceed (Y/n)? y
-  Successfully uninstalled pefile-2023.2.7
-PS C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master> python -m pip install pefile==2022.5.30
-Collecting pefile==2022.5.30
-  Downloading pefile-2022.5.30.tar.gz (72 kB)
-     ---------------------------------------- 72.9/72.9 kB 666.5 kB/s eta 0:00:00
-  Installing build dependencies ... done
-  Getting requirements to build wheel ... done
-  Preparing metadata (pyproject.toml) ... done
-Collecting future (from pefile==2022.5.30)
-  Downloading future-0.18.3.tar.gz (840 kB)
-     ---------------------------------------- 840.9/840.9 kB 4.8 MB/s eta 0:00:00
-  Installing build dependencies ... done
-  Getting requirements to build wheel ... done
-  Preparing metadata (pyproject.toml) ... done
-Building wheels for collected packages: pefile, future
-  Building wheel for pefile (pyproject.toml) ... done
-  Created wheel for pefile: filename=pefile-2022.5.30-py3-none-any.whl size=69374 sha256=d1770055e244118c0a5710a880de12873245959cefa7cba73c68c453b6ba85ed
-  Stored in directory: c:\users\temp\appdata\local\pip\cache\wheels\95\f6\9c\60e1658da0aa39608c6f8b46e67c19347cc426e988de3734d2
-  Building wheel for future (pyproject.toml) ... done
-  Created wheel for future: filename=future-0.18.3-py3-none-any.whl size=492054 sha256=8ea1238d6d45139a6828d93eeba6b59160354925f19e7269ba8ed3c51107a159
-  Stored in directory: c:\users\temp\appdata\local\pip\cache\wheels\f1\54\27\4e5cb4bd05116c097877e85a206a2e08d301aaa9b7af719909
-Successfully built pefile future
-Installing collected packages: future, pefile
-  WARNING: The scripts futurize.exe and pasteurize.exe are installed in 'C:\Users\temp\AppData\Local\Programs\Python\Python312\Scripts' which is not on PATH.
-  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
-Successfully installed future-0.18.3 pefile-2022.5.30
-PS C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master> python DiaGetVDInfo.py
-C:\Windows\System32\twinui.pcshell.dll
-True
-Traceback (most recent call last):
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 102, in <module>
-    actxprxy = PEFile(r"C:\Windows\Sysnative\actxprxy.dll")
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master\DiaGetVDInfo.py", line 35, in __init__
-    pefile.PE.__init__(self, path)
-  File "C:\Users\temp\AppData\Local\Programs\Python\Python312\Lib\site-packages\pefile.py", line 2777, in __init__
-    self.__parse__(name, data, fast_load)
-  File "C:\Users\temp\AppData\Local\Programs\Python\Python312\Lib\site-packages\pefile.py", line 2830, in __parse__
-    stat = os.stat(fname)
-           ^^^^^^^^^^^^^^
-FileNotFoundError: [WinError 3] The system cannot find the path specified: 'C:\\Windows\\Sysnative\\actxprxy.dll'
+```
 PS C:\Users\temp\Downloads\GetVirtualDesktopAPI_DIA-master\GetVirtualDesktopAPI_DIA-master> python DiaGetVDInfo.py
 C:\Windows\System32\twinui.pcshell.dll
 True
@@ -680,3 +591,4 @@ Dumping vftable: const VirtualDesktopsApi::`vftable'
     Method  4: public: virtual long __cdecl VirtualDesktopsApi::GetWindowDesktopId(struct HWND__ *,struct _GUID *) (?GetWindowDesktopId@VirtualDesktopsApi@@UEAAJPEAUHWND__@@PEAU_GUID@@@Z)
     Method  5: public: virtual long __cdecl VirtualDesktopsApi::MoveWindowToDesktop(struct HWND__ *,struct _GUID const &) (?MoveWindowToDesktop@VirtualDesktopsApi@@UEAAJPEAUHWND__@@AEBU_GUID@@@Z)
     Method  6: public: virtual void * __cdecl VirtualDesktopsApi::`scalar deleting destructor'(unsigned int) (??_GVirtualDesktopsApi@@UEAAPEAXI@Z)
+```
